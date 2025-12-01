@@ -1,0 +1,8 @@
+{
+  "name": "GolfProRX",
+  "description": "The ultimate AI-powered golf companion integrating bio-metrics, GPS course data, and simulator connectivity.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
